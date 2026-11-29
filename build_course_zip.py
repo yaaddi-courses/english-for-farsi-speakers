@@ -30,9 +30,14 @@ Run this after any change to a course's source/, then `git add
 
 import csv
 import io
+import json
 import os
+import re
+import subprocess
 import sys
 import zipfile
+
+YAADDI_COURSE_HEADER = b"YADI\x01\x01"
 
 
 def read_csv_text(text):
@@ -71,6 +76,38 @@ def collect_referenced_filenames(meta_rows, unit_rows, card_rows, pronunciation_
     return sorted(names)
 
 
+def detect_source_metadata(course_dir):
+    meta_json_path = os.path.join(course_dir, "meta.json")
+    course_id = None
+    if os.path.isfile(meta_json_path):
+        try:
+            with open(meta_json_path, encoding="utf-8") as f:
+                course_id = (json.load(f).get("id") or "").strip() or None
+        except Exception:
+            course_id = None
+    repo = None
+    branch = "main"
+    try:
+        res = subprocess.run(
+            ["git", "remote", "get-url", "origin"],
+            cwd=course_dir,
+            capture_output=True,
+            text=True,
+        )
+        if res.returncode == 0:
+            m = re.search(r"github\.com[:/]([^/\s]+/[^/\s]+?)(?:\.git)?$", res.stdout.strip())
+            if m:
+                repo = m.group(1)
+    except Exception:
+        repo = None
+    if not repo:
+        return None
+    payload = {"repo": repo, "branch": branch}
+    if course_id:
+        payload["id"] = course_id
+    return json.dumps(payload, indent=2) + "\n"
+
+
 def main():
     if len(sys.argv) != 2:
         print("Usage: python build_release_zip.py <course-folder>", file=sys.stderr)
@@ -106,6 +143,15 @@ def main():
         with open(pronunciations_path, encoding="utf-8-sig") as f:
             pronunciations_text = f.read()
 
+    # "Learn more" articles (optional): source/articles/<slug>.md ship inside the zip as articles/<slug>.md.
+    articles_dir = os.path.join(source_dir, "articles")
+    articles = {}
+    if os.path.isdir(articles_dir):
+        for name in sorted(os.listdir(articles_dir)):
+            if name.endswith(".md"):
+                with open(os.path.join(articles_dir, name), encoding="utf-8-sig") as f:
+                    articles[name] = f.read()
+
     meta_rows = read_csv_text(meta_text)
     if not meta_rows or not (meta_rows[0].get("slug") or "").strip():
         print("source/meta.csv is missing a \"slug\" column/value.", file=sys.stderr)
@@ -120,7 +166,7 @@ def main():
         meta_rows,
         read_csv_text(units_text),
         read_csv_text(cards_text),
-        read_csv_text(pronunciations_text) if pronunciations_text else (),
+        read_csv_text(pronunciations_text) if pronunciations_text is not None else (),
     )
     missing = []
     resolved = {}
@@ -147,14 +193,49 @@ def main():
             zf.writestr("glossary.csv", glossary_text)
         if pronunciations_text is not None:
             zf.writestr("pronunciations.csv", pronunciations_text)
+        for name, text in articles.items():
+            zf.writestr("articles/" + name, text)
         for filename, path in resolved.items():
             zf.write(path, filename)
 
+    yaaddi_name = f"{slug}.yaaddi"
+    yaaddi_path = os.path.join(course_dir, yaaddi_name)
+    yaaddi_buf = io.BytesIO()
+    source_json = detect_source_metadata(course_dir)
+    with zipfile.ZipFile(yaaddi_buf, "w", zipfile.ZIP_DEFLATED) as zf:
+        zf.writestr("meta.csv", meta_text)
+        zf.writestr("units.csv", units_text)
+        zf.writestr("cards.csv", cards_text)
+        if glossary_text is not None:
+            zf.writestr("glossary.csv", glossary_text)
+        if pronunciations_text is not None:
+            zf.writestr("pronunciations.csv", pronunciations_text)
+        if source_json is not None:
+            zf.writestr("source.json", source_json)
+        for name, text in articles.items():
+            zf.writestr("articles/" + name, text)
+        for filename, path in resolved.items():
+            zf.write(path, filename)
+    with open(yaaddi_path, "wb") as f:
+        f.write(YAADDI_COURSE_HEADER)
+        f.write(yaaddi_buf.getvalue())
+
+    meta_json_path = os.path.join(course_dir, "meta.json")
+    if os.path.isfile(meta_json_path):
+        with open(meta_json_path, encoding="utf-8") as f:
+            meta_json = json.load(f)
+        if meta_json.get("yaaddiFile") != yaaddi_name:
+            meta_json["yaaddiFile"] = yaaddi_name
+            with open(meta_json_path, "w", encoding="utf-8", newline="\n") as f:
+                json.dump(meta_json, f, indent=2, ensure_ascii=False)
+                f.write("\n")
+
     size_kb = round(os.path.getsize(out_path) / 1024)
     glossary_note = " + glossary.csv" if glossary_text is not None else ""
-    glossary_note += " + pronunciations.csv" if pronunciations_text is not None else ""
+    if articles:
+        glossary_note += f" + {len(articles)} article(s)"
     print(
-        f"Wrote {out_path} ({size_kb} KB — meta/units/cards.csv{glossary_note} + {len(resolved)} media file(s))",
+        f"Wrote {out_path} and {yaaddi_path} ({size_kb} KB — meta/units/cards.csv{glossary_note} + {len(resolved)} media file(s))",
         file=sys.stderr,
     )
     print(f"slug={slug} version={version}")
