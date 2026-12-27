@@ -4,7 +4,7 @@
   "description": "Practical, real-world English for Farsi speakers who want to travel and get by in everyday situations — greetings, airports, hotels, food, shopping, small talk, and handling problems. No grammar drills, no exam prep, just the phrases you'd actually use.",
   "image": "cover.png",
   "file": "english-for-farsi-speakers.zip",
-  "version": "1.5.3",
+  "version": "1.5.4",
   "language": "fa",
   "titleTranslations": {
     "fa": "انگلیسی برای فارسی‌زبان‌ها"
@@ -43,6 +43,11 @@
       "version": "1.5.3",
       "date": "2026-12-25",
       "notes": "Updated course cover and deck pictures."
+    },
+    {
+      "version": "1.5.4",
+      "date": "2026-12-27",
+      "notes": "Clearer wording and formatting in cards and articles. Sharper pictures."
     }
   ],
   "toc": [

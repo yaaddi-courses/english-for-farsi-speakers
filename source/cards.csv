@@ -384,12 +384,12 @@ I am from."
 9858,2,type_answer,exercise,9855,«من در شیراز اقامت دارم» را به انگلیسی بنویسید.,I am staying in Shiraz,,,,,I am staying in Shiraz
 9860,2,match_pairs,exercise,9855,هر عبارت را به معنای فارسی آن وصل کنید.,in↔در|staying↔اقامت|from↔از|I↔من,,,,,هر عبارت را با معنای فارسی آن جفت کنید.
 9861,2,true_false,preview,9862,"Nice to meet you
-یعنی «خوشحالم»، درست یا غلط؟",,true,,,,"Nice to meet you
-یعنی خوشحالم."
+یعنی «از آشنایی با شما خوشحالم»، درست یا غلط؟",,true,,,,"Nice to meet you
+یعنی از آشنایی با شما خوشحالم."
 9862,2,multiple_choice,main,,"Nice to meet you
-یعنی چی؟",خوشحالم|در|اقامت,0,,,,این یک عبارت ثابت است که موقع آشنایی می‌گوییم.
+یعنی چی؟",از آشنایی با شما خوشحالم|در|اقامت,0,,,,این یک عبارت ثابت است که موقع آشنایی می‌گوییم.
 9863,2,order,exercise,9862,جمله را به ترتیب درست بچینید.,My|name|is|Sara.|Nice to meet you.,,,,,بعد از گفتن اسمت، این جمله را برای خوشحالی از آشنایی می‌گویید.
-9865,2,match_pairs,exercise,9862,هر عبارت را به معنای فارسی آن وصل کنید.,Nice to meet you↔خوشحالم|I↔من|am↔هستم,,,,,هر عبارت را با معنای فارسی آن جفت کنید.
+9865,2,match_pairs,exercise,9862,هر عبارت را به معنای فارسی آن وصل کنید.,Nice to meet you↔از آشنایی با شما خوشحالم|I↔من|am↔هستم,,,,,هر عبارت را با معنای فارسی آن جفت کنید.
 11539,5,true_false,preview,11540,"Passport
 یعنی «پاسپورت»، درست یا غلط؟",,true,,,,"Passport
 یعنی پاسپورت."
@@ -413,7 +413,7 @@ Passport
 11550,5,order,exercise,11549,جمله را به ترتیب درست بچینید.,"Boarding pass,|Please",,,,,این جمله را با کلماتی که تاکنون یاد گرفته‌اید می‌سازید. معنای آن: کارت پرواز، لطفاً
 11552,5,multiple_choice,exercise,11549,کدام گزینه به معنای «کارت پرواز» است؟,quarter to|Boarding pass|Yesterday,1,,,,"Boarding pass
 یعنی کارت پرواز."
-11553,5,match_pairs,exercise,11549,هر عبارت را به معنای فارسی آن وصل کنید.,Boarding pass↔کارت پرواز|One↔یک|Tomorrow↔فردا,,,,,You just need to match the English phrases on the left side to their accurate Persian translations on the right.
+11553,5,match_pairs,exercise,11549,هر عبارت را به معنای فارسی آن وصل کنید.,Boarding pass↔کارت پرواز|One↔یک|Tomorrow↔فردا,,,,,هر عبارت انگلیسی در سمت چپ را به معنای دقیق فارسی آن در سمت راست وصل کنید.
 11555,5,listening_card,exercise,11549,,select|Two|Boarding pass|Today,1,,gen_3_18_131.wav,,"عبارتی که شنیدید:
 Boarding pass
 (کارت پرواز)"
@@ -423,7 +423,7 @@ Boarding pass
 11557,5,multiple_choice,main,,"Where is the
 یعنی چی؟",کجا هست|کارت پرواز|ساعت هست,0,,,,"Where is the
 یعنی کجا هست."
-11559,5,match_pairs,exercise,11557,هر عبارت را به معنای فارسی آن وصل کنید.,Where is the↔کجاست|How much is↔چقدر است|What time is it?↔ساعت چند هست؟,,,,,You need to pair up these common English phrases with their accurate Persian translations so you know how to ask them in conversation.
+11559,5,match_pairs,exercise,11557,هر عبارت را به معنای فارسی آن وصل کنید.,Where is the↔کجاست|How much is↔چقدر است|What time is it?↔ساعت چند هست؟,,,,,این عبارت‌های پرکاربرد انگلیسی را به معنای دقیق فارسی آن‌ها وصل کنید تا در مکالمه راحت‌تر از آن‌ها استفاده کنید.
 11561,5,type_answer,exercise,11557,«کجا هست» به انگلیسی چیست؟ تایپ کنید.,Where is the,,,,,"Where is the
 یعنی کجا هست."
 11562,5,listening_card,exercise,11557,,select|Where is the|Boarding pass|Change,0,,gen_3_18_139.wav,,"عبارتی که شنیدید:
@@ -505,7 +505,7 @@ Bus
 یعنی مستقیم برو."
 11606,6,multiple_choice,exercise,11605,کدام گزینه به معنای «مستقیم برو» است؟,Three|Tomorrow|Straight ahead,2,,,,"Straight ahead
 یعنی مستقیم برو."
-11607,6,match_pairs,exercise,11605,هر عبارت را به معنای فارسی آن وصل کنید.,Straight ahead↔مستقیم برو|Tomorrow↔فردا|This↔این,,,,,"Connect the English directional or temporal phrases, such as 'Straight ahead' and 'Tomorrow,' with their corresponding meanings in Persian."
+11607,6,match_pairs,exercise,11605,هر عبارت را به معنای فارسی آن وصل کنید.,Straight ahead↔مستقیم برو|Tomorrow↔فردا|This↔این,,,,,عبارت‌های جهت‌یابی و زمان را با معنای فارسی درستشان جفت کنید.
 11609,6,type_answer,exercise,11605,«مستقیم برو» به انگلیسی چیست؟ تایپ کنید.,Straight ahead,,,,,"Straight ahead
 یعنی مستقیم برو."
 11610,6,listening_card,exercise,11605,,select|Straight ahead|half past|Too expensive,0,,gen_3_18_187.wav,,"عبارتی که شنیدید:
@@ -542,7 +542,7 @@ Turn right
 یعنی چی؟",اتاق|کارت پرواز|خیلی گران است,0,,,,"Room
 یعنی اتاق."
 11625,7,order,exercise,11624,جمله را به ترتیب درست بچینید.,I want|a|Room,,,,,این جمله را با کلماتی که تاکنون یاد گرفته‌اید می‌سازید. معنای آن: اتاق می‌خواهم
-11627,7,select_blank,exercise,11624,I want a ___,Room|It's|Tomorrow,0,,,,این جمله را با کلماتی که تاکنون یاد گرفته‌اید می‌سازید. معنای آن: اتاق می‌خواهم
+11627,7,select_blank,exercise,11624,اتاق می‌خواهم. I want a ___,Room|Key|Taxi,0,,,,این جمله را با کلماتی که تاکنون یاد گرفته‌اید می‌سازید. معنای آن: اتاق می‌خواهم
 11628,7,type_answer,exercise,11624,«اتاق می‌خواهم» را به انگلیسی بنویسید.,I want a Room,,,,,I want a Room
 11629,7,multiple_choice,exercise,11624,کدام گزینه به معنای «اتاق» است؟,Too expensive|One|Room,2,,,,"Room
 یعنی اتاق."
@@ -763,7 +763,7 @@ Too small
 یعنی چی؟",تخفیف|ربع به|مستقیم برو,0,,,,"Discount
 یعنی تخفیف."
 11765,9,order,exercise,11764,جمله را به ترتیب درست بچینید.,I want|a|Discount,,,,,این جمله را با کلماتی که تاکنون یاد گرفته‌اید می‌سازید. معنای آن: تخفیف می‌خواهم
-11767,9,select_blank,exercise,11764,I want a ___,o'clock|Delicious|Discount,2,,,,این جمله را با کلماتی که تاکنون یاد گرفته‌اید می‌سازید. معنای آن: تخفیف می‌خواهم
+11767,9,select_blank,exercise,11764,تخفیف می‌خواهم. I want a ___,Menu|Room|Discount,2,,,,این جمله را با کلماتی که تاکنون یاد گرفته‌اید می‌سازید. معنای آن: تخفیف می‌خواهم
 11768,9,type_answer,exercise,11764,«تخفیف می‌خواهم» را به انگلیسی بنویسید.,I want a Discount,,,,,I want a Discount
 11769,9,multiple_choice,exercise,11764,کدام گزینه به معنای «تخفیف» است؟,Discount|Straight ahead|o'clock,0,,,,"Discount
 یعنی تخفیف."
@@ -794,8 +794,8 @@ Cash
 یعنی چی؟",کارت|فردا|خیلی گران است,0,,,,"Card
 یعنی کارت."
 11785,9,order,exercise,11784,جمله را به ترتیب درست بچینید.,I have|a|Card,,,,,این جمله را با کلماتی که تاکنون یاد گرفته‌اید می‌سازید. معنای آن: کارت دارم؛؛نقد دارم
-11787,9,select_blank,exercise,11784,I have a ___,Card|Cash|Spicy,0,,,,"Since we are talking about an item owned, 'Card' fits grammatically (I have a card). While 'Cash' is money, it usually requires 'some' or changes the structure; 'Spicy' is an adjective and cannot follow 'a.'"
-11788,9,order,exercise,11784,این جمله را هم به ترتیب درست بچینید.,I have|Cash,,,,,"The subject pronoun 'I' must come first, followed by the verb 'have,' making the correct order 'I have cash.' You can't say 'Cash I have.'"
+11787,9,select_blank,exercise,11784,I have a ___,Card|Cash|Spicy,0,,,,چون درباره‌ی داشتن یک وسیله صحبت می‌کنیم، «Card» از نظر دستوری درست است (I have a card). «Cash» غیرقابل‌شمارش است و «Spicy» صفت است، بنابراین هیچ‌کدام بعد از «a» نمی‌آیند.
+11788,9,order,exercise,11784,این جمله را هم به ترتیب درست بچینید.,I have|Cash,,,,,در انگلیسی ابتدا فاعل «I» و بعد فعل «have» می‌آید، پس ترتیب درست «I have cash» است.
 11789,9,multiple_choice,exercise,11784,کدام گزینه به معنای «کارت» است؟,Spicy|Taxi|Card,2,,,,"Card
 یعنی کارت."
 11790,9,match_pairs,exercise,11784,هر عبارت را به معنای فارسی آن وصل کنید.,Card↔کارت|Room↔اتاق|Sweet↔شیرین,,,,,هر عبارت را با معنای فارسی آن جفت کنید.
@@ -913,7 +913,7 @@ I don't understand
 11853,11,order,exercise,11852,جمله را به ترتیب درست بچینید.,I don't understand.|Slower please.,,,,,این جمله را با کلماتی که تاکنون یاد گرفته‌اید می‌سازید. معنای آن: نمی‌فهمم. آروم‌تر لطفاً.
 11855,11,multiple_choice,exercise,11852,کدام گزینه به معنای «آروم‌تر لطفاً» است؟,Slower please|Key|Too big,0,,,,"Slower please
 یعنی آروم‌تر لطفاً."
-11856,11,match_pairs,exercise,11852,هر عبارت را به معنای فارسی آن وصل کنید.,Slower please↔آروم‌تر لطفاً|Too expensive↔خیلی گران است|Yesterday↔دیروز,,,,,Connect each English phrase on the left with its accurate meaning in Persian on the right.
+11856,11,match_pairs,exercise,11852,هر عبارت را به معنای فارسی آن وصل کنید.,Slower please↔آروم‌تر لطفاً|Too expensive↔خیلی گران است|Yesterday↔دیروز,,,,,هر عبارت انگلیسی در سمت چپ را به معنای درست فارسی آن در سمت راست وصل کنید.
 11858,11,listening_card,exercise,11852,,select|Cash|Slower please|Broken,1,,gen_3_18_434.wav,,"عبارتی که شنیدید:
 Slower please
 (آروم‌تر لطفاً)"
@@ -1005,7 +1005,7 @@ SIM card
 11910,12,type_answer,exercise,11907,«رمز وای‌فای، لطفاً» را به انگلیسی بنویسید.,"Wifi password, Please",,,,,"Wifi password, Please"
 11911,12,multiple_choice,exercise,11907,کدام گزینه به معنای «رمز وای‌فای» است؟,Three|Nice weather|Wifi password,2,,,,"Wifi password
 یعنی رمز وای‌فای."
-11912,12,match_pairs,exercise,11907,هر عبارت را به معنای فارسی آن وصل کنید.,Wifi password↔رمز وای‌فای|Turn left↔به چپ بپیچید|The bill↔صورتحساب,,,,,"You need to match these common English travel phrases with their correct Persian meanings. For example, 'The bill' refers to what you pay at the end of a meal."
+11912,12,match_pairs,exercise,11907,هر عبارت را به معنای فارسی آن وصل کنید.,Wifi password↔رمز وای‌فای|Turn left↔به چپ بپیچید|The bill↔صورتحساب,,,,,این عبارت‌های پرکاربرد سفر را به معنای درست فارسی آن‌ها وصل کنید. مثلاً «The bill» یعنی صورتحسابی که در پایان غذا می‌پردازید.
 11914,12,type_answer,exercise,11907,«رمز وای‌فای» به انگلیسی چیست؟ تایپ کنید.,Wifi password,,,,,"Wifi password
 یعنی رمز وای‌فای."
 11915,12,listening_card,exercise,11907,,select|Wifi password|No problem|Too big,0,,gen_3_18_489.wav,,"عبارتی که شنیدید:
@@ -1045,7 +1045,7 @@ Charger
 یعنی آنتن ندارد."
 11936,12,multiple_choice,exercise,11935,کدام گزینه به معنای «آنتن ندارد» است؟,I need|Sweet|No signal,2,,,,"No signal
 یعنی آنتن ندارد."
-11937,12,match_pairs,exercise,11935,هر عبارت را به معنای فارسی آن وصل کنید.,No signal↔آنتن ندارد|Delicious↔خوشمزه|Change↔پول خرد,,,,,"This matching exercise tests your vocabulary knowledge. Remember that 'Delicious' describes taste, while 'Change' usually relates to money."
+11937,12,match_pairs,exercise,11935,هر عبارت را به معنای فارسی آن وصل کنید.,No signal↔آنتن ندارد|Delicious↔خوشمزه|Change↔پول خرد,,,,,هر عبارت انگلیسی را با معنای درست فارسی آن جفت کنید. «Delicious» برای مزه به کار می‌رود و «Change» در خرید یعنی پول خرد.
 11939,12,type_answer,exercise,11935,«آنتن ندارد» به انگلیسی چیست؟ تایپ کنید.,No signal,,,,,"No signal
 یعنی آنتن ندارد."
 11940,12,listening_card,exercise,11935,,select|No signal|Reservation|Cash,0,,gen_3_18_517.wav,,"عبارتی که شنیدید:
@@ -1160,7 +1160,7 @@ Let's meet
 یعنی چی؟",چه ساعتی مناسب؟|وقت دارم|بعداً می‌بینمت,0,,,,"What time works?
 یعنی چه ساعتی مناسب؟."
 12002,14,order,exercise,12001,جمله را به ترتیب درست بچینید.,Let's meet.|What time works?,,,,,این جمله را با کلماتی که تاکنون یاد گرفته‌اید می‌سازید. معنای آن: بیایید یکدیگر را ببینیم. چه ساعتی مناسب؟
-12005,14,match_pairs,exercise,12001,هر عبارت را به معنای فارسی آن وصل کنید.,What time works?↔چه ساعتی مناسب؟|Card↔کارت|Congratulations↔تبریک,,,,,"You are simply matching common English phrases with their accurate Persian translations, confirming your understanding of basic vocabulary pairings."
+12005,14,match_pairs,exercise,12001,هر عبارت را به معنای فارسی آن وصل کنید.,What time works?↔چه ساعتی مناسب؟|Card↔کارت|Congratulations↔تبریک,,,,,هر عبارت انگلیسی را به معنای دقیق فارسی آن وصل کنید.
 12007,14,type_answer,exercise,12001,«چه ساعتی مناسب؟» به انگلیسی چیست؟ تایپ کنید.,What time works?,,,,,"What time works?
 یعنی چه ساعتی مناسب؟."
 12008,14,listening_card,exercise,12001,,select|What time works?|This address|Key,0,,gen_3_18_583.wav,,"عبارتی که شنیدید:
@@ -1589,7 +1589,7 @@ Nine
 یعنی ده."
 12256,3,multiple_choice,exercise,12255,کدام گزینه به معنای «ده» است؟,Ten|Two|Seven,0,,,,"Ten
 یعنی ده."
-12257,3,match_pairs,exercise,12255,هر عبارت را به معنای فارسی آن وصل کنید.,Ten↔ده|Nine↔نه|Four↔چهار,,,,,Just connect each English number word with its proper Persian translation.
+12257,3,match_pairs,exercise,12255,هر عبارت را به معنای فارسی آن وصل کنید.,Ten↔ده|Nine↔نه|Four↔چهار,,,,,هر عدد انگلیسی را به معنای فارسی درست آن وصل کنید.
 12259,3,type_answer,exercise,12255,«ده» به انگلیسی چیست؟ تایپ کنید.,Ten,,,,,"Ten
 یعنی ده."
 12260,3,listening_card,exercise,12255,,select|Ten|Four|Seven,0,,regen34_56.wav,,"عبارتی که شنیدید:
@@ -1603,7 +1603,7 @@ Ten
 یعنی یازده."
 12263,3,multiple_choice,exercise,12262,کدام گزینه به معنای «یازده» است؟,Two|Eleven|Six,1,,,,"Eleven
 یعنی یازده."
-12264,3,match_pairs,exercise,12262,هر عبارت را به معنای فارسی آن وصل کنید.,Eleven↔یازده|Eight↔هشت|Six↔شش,,,,,Connect each English number word with its proper Persian translation.
+12264,3,match_pairs,exercise,12262,هر عبارت را به معنای فارسی آن وصل کنید.,Eleven↔یازده|Eight↔هشت|Six↔شش,,,,,هر عدد انگلیسی را به معنای فارسی درست آن وصل کنید.
 12266,3,listening_card,exercise,12262,,select|Ten|Four|Eleven,2,,regen34_63.wav,,"عبارتی که شنیدید:
 Eleven
 (یازده)"
@@ -2853,7 +2853,7 @@ B: {{3}}!",word_bank|My email is~this~Thanks for everything~Keep in touch~Take c
 12877,5,type_answer,exercise,12874,«چک-این کجا هست؟» را به انگلیسی بنویسید.,Where is the Check-in?,,,,,Where is the Check-in?
 12878,5,multiple_choice,exercise,12874,کدام گزینه به معنای «چک-این» است؟,No|Check-in|Fifty,1,,,,"Check-in
 یعنی چک-این."
-12879,5,match_pairs,exercise,12874,هر عبارت را به معنای فارسی آن وصل کنید.,Check-in↔چک-این|Ten↔ده|I'm hungry↔گرسنه هستم,,,,,You need to match the English phrases like 'Check-in' or 'I'm hungry' with their accurate Persian translations to correctly pair them.
+12879,5,match_pairs,exercise,12874,هر عبارت را به معنای فارسی آن وصل کنید.,Check-in↔چک-این|Ten↔ده|I'm hungry↔گرسنه هستم,,,,,عبارت‌های انگلیسی مانند «Check-in» و «I'm hungry» را به معنای درست فارسی آن‌ها وصل کنید.
 12881,5,listening_card,exercise,12874,,select|Check-in|One|I'm thirsty,0,,course_425.wav,,"عبارتی که شنیدید:
 Check-in
 (چک-این)"
@@ -2866,7 +2866,7 @@ Check-in
 12884,5,order,exercise,12883,جمله را به ترتیب درست بچینید.,Where is the|Customs?,,,,,این جمله را با کلماتی که تاکنون یاد گرفته‌اید می‌سازید. معنای آن: گمرک کجا هست؟
 12886,5,multiple_choice,exercise,12883,کدام گزینه به معنای «گمرک» است؟,Goodbye|Yesterday|Customs,2,,,,"Customs
 یعنی گمرک."
-12887,5,match_pairs,exercise,12883,هر عبارت را به معنای فارسی آن وصل کنید.,Customs↔گمرک|Five↔پنج|Nice to meet you↔خوشحالم,,,,,هر عبارت را با معنای فارسی آن جفت کنید.
+12887,5,match_pairs,exercise,12883,هر عبارت را به معنای فارسی آن وصل کنید.,Customs↔گمرک|Five↔پنج|Nice to meet you↔از آشنایی با شما خوشحالم,,,,,هر عبارت را با معنای فارسی آن جفت کنید.
 12889,5,listening_card,exercise,12883,,select|Customs|Sorry|Six,0,,course_434.wav,,"عبارتی که شنیدید:
 Customs
 (گمرک)"
@@ -2973,7 +2973,7 @@ Police
 12946,16,type_answer,exercise,12943,«این خوب است.» را به انگلیسی بنویسید.,This is Good.,,,,,This is Good.
 12947,16,multiple_choice,exercise,12943,کدام گزینه به معنای «خوب» است؟,I'm thirsty|Excuse me|Good,2,,,,"Good
 یعنی خوب."
-12948,16,match_pairs,exercise,12943,هر عبارت را به معنای فارسی آن وصل کنید.,Good↔خوب|Charger↔شارژر|Repeat please↔تکرار کن لطفاً,,,,,Connect each English phrase or word with its accurate Persian translation to show you understand the meaning.
+12948,16,match_pairs,exercise,12943,هر عبارت را به معنای فارسی آن وصل کنید.,Good↔خوب|Charger↔شارژر|Repeat please↔تکرار کن لطفاً,,,,,هر کلمه یا عبارت انگلیسی را به معنای درست فارسی آن وصل کنید.
 12950,16,type_answer,exercise,12943,«خوب» به انگلیسی چیست؟ تایپ کنید.,Good,,,,,"Good
 یعنی خوب."
 12951,16,listening_card,exercise,12943,,select|Good|Understand|Yes,0,,course_1038.wav,,"عبارتی که شنیدید:
@@ -3027,7 +3027,7 @@ Cold
 12979,17,multiple_choice,main,,"Open
 یعنی چی؟",باز|تخفیف|بد,0,,,,"Open
 یعنی باز."
-12980,17,order,exercise,12979,جمله را به ترتیب درست بچینید.,This is|Open.,,,,,"In English, we place the demonstrative pronoun ('This') first, followed by the verb ('is'), and then the adjective ('open')."
+12980,17,order,exercise,12979,جمله را به ترتیب درست بچینید.,This is|Open.,,,,,در انگلیسی ابتدا ضمیر اشاره «This»، سپس فعل «is» و در آخر صفت «open» می‌آید.
 12982,17,type_answer,exercise,12979,«اینجا باز هست.» را به انگلیسی بنویسید.,This is Open.,,,,,This is Open.
 12983,17,multiple_choice,exercise,12979,کدام گزینه به معنای «باز» است؟,Thank you|Excuse me|Open,2,,,,"Open
 یعنی باز."
@@ -3220,7 +3220,7 @@ See
 یعنی «چی»، درست یا غلط؟",,true,,,,"What
 یعنی چی."
 13138,2,multiple_choice,main,,"What
-یعنی چی؟",چی|من|هست,0,,,,"What
+چه معنایی دارد؟",چی|من|هست,0,,,,"What
 یعنی چی."
 13139,2,multiple_choice,exercise,13138,کدام گزینه به معنای «چی» است؟,staying|I|What,2,,,,"What
 یعنی چی."
@@ -3290,34 +3290,34 @@ Sorry
 20015,1,listening_card,exercise,9086,,select|Goodbye|Excuse me|Sorry,0,,course_2015.wav,,"عبارتی که شنیدید:
 Goodbye
 (خداحافظ)"
-20016,2,listening_card,exercise,9816,,type|I,,,,,"عبارتی که شنیدید:
+20016,2,listening_card,exercise,9816,,type|I,,,pron_042dc4512f.mp3,,"عبارتی که شنیدید:
 I
 (من)"
-20017,2,listening_card,exercise,9821,,type|am,,,,,"عبارتی که شنیدید:
+20017,2,listening_card,exercise,9821,,type|am,,,pron_96e8155732.mp3,,"عبارتی که شنیدید:
 am
 (هستم)"
-20018,2,listening_card,exercise,9826,,select|am|My|I,1,,,,"عبارتی که شنیدید:
+20018,2,listening_card,exercise,9826,,select|am|My|I,1,,pron_3ece1471f4.mp3,,"عبارتی که شنیدید:
 My
 (مال من)"
-20019,2,listening_card,exercise,9831,,select|My|name|am,1,,,,"عبارتی که شنیدید:
+20019,2,listening_card,exercise,9831,,select|My|name|am,1,,pron_6ae999552a.mp3,,"عبارتی که شنیدید:
 name
 (اسم)"
-20020,2,listening_card,exercise,9836,,select|My|name|is,2,,,,"عبارتی که شنیدید:
+20020,2,listening_card,exercise,9836,,select|My|name|is,2,,pron_b47f363e2b.mp3,,"عبارتی که شنیدید:
 is
 (است)"
-20021,2,listening_card,exercise,9843,,select|is|from|name,1,,,,"عبارتی که شنیدید:
+20021,2,listening_card,exercise,9843,,select|is|from|name,1,,pron_0b1e95cfd9.mp3,,"عبارتی که شنیدید:
 from
 (از)"
-20022,2,listening_card,exercise,9850,,select|is|staying|from,1,,,,"عبارتی که شنیدید:
+20022,2,listening_card,exercise,9850,,select|is|staying|from,1,,pron_fc6743ea94.mp3,,"عبارتی که شنیدید:
 staying
 (اقامت)"
-20023,2,listening_card,exercise,9855,,select|from|staying|in,2,,,,"عبارتی که شنیدید:
+20023,2,listening_card,exercise,9855,,select|from|staying|in,2,,pron_af10ef20dd.mp3,,"عبارتی که شنیدید:
 in
 (در)"
-20024,2,listening_card,exercise,9862,,select|Nice to meet you|in|staying,0,,,,"عبارتی که شنیدید:
+20024,2,listening_card,exercise,9862,,select|Nice to meet you|in|staying,0,,pron_a2a75a27ba.mp3,,"عبارتی که شنیدید:
 Nice to meet you
 (از آشنایی‌تان خوشبختم)"
-20025,3,listening_card,exercise,12200,,type|One,,,,,"عبارتی که شنیدید:
+20025,3,listening_card,exercise,12200,,type|One,,,pron_fe05bcdcdc.mp3,,"عبارتی که شنیدید:
 One
 (یک)"
 31001,1,listening_card,exercise,9001,,select|سلام|لطفاً|ممنون,0,,course_2001.wav,,"عبارتی که شنیدید:
@@ -4737,7 +4737,7 @@ Z
 39032,2,true_false,exam,,«staying» یعنی «ممنون».,,false,,,,نه؛ «staying» یعنی «اقامت».
 39033,2,multiple_choice,exam,,معنی «What» کدام است؟,ممنون|لطفاً|چی,2,,,,«What» یعنی «چی».
 39034,2,multiple_choice,exam,,«مال تو» به انگلیسی کدام است؟,your|staying|from,0,,,,«مال تو» را می‌گوییم «your».
-39035,2,true_false,exam,,«Nice to meet you» یعنی «خوشحالم».,,true,,,,درست است؛ «Nice to meet you» یعنی «خوشحالم».
+39035,2,true_false,exam,,«Nice to meet you» یعنی «از آشنایی با شما خوشحالم».,,true,,,,درست است؛ «Nice to meet you» یعنی «از آشنایی با شما خوشحالم».
 39036,3,true_false,exam,,«Two» یعنی «از».,,false,,,,نه؛ «Two» یعنی «دو».
 39037,3,multiple_choice,exam,,معنی «Three» کدام است؟,سه|شصت|هشت,0,,,,«Three» یعنی «سه».
 39038,3,multiple_choice,exam,,«چهار» به انگلیسی کدام است؟,staying|Four|am,1,,,,«چهار» را می‌گوییم «Four».
